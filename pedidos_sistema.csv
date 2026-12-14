@@ -1,0 +1,13 @@
+﻿pedido_id,cliente,equipamento,qtd,valor_total,desconto_pct,aprovador_desconto,cep_entrega,status_sistema,inspecao_saida
+PED-1001,TechSul Soluções,Notebook Dell Latitude,2,8400.0,10,,04538132,FATURADO,APROVADA
+PED-1002,Clínica Vida,Monitor LG 24p,5,4250.0,5,,01310100,FATURADO,APROVADA
+PED-1003,Logística Rápida,Coletor de Dados Zebra,3,6900.0,0,,04711130,FATURADO,REPROVADA
+PED-1004,Escritório Alfa,Dock Station USB-C,4,1800.0,18,GER-04,05424020,FATURADO,APROVADA
+PED-1005,Construtora Horizonte,Tablet Samsung Tab A9,6,7200.0,22,,04094050,FATURADO,APROVADA
+PED-1006,Padaria Estrela,Terminal PDV Touch,1,3100.0,0,,04849000,FATURADO,APROVADA
+PED-1007,AutoPeças Centro,Leitor Código Barras,2,-150.0,0,,0485099,FATURADO,PENDENTE
+PED-1008,Escola Futuro,Chromebook Lenovo,10,19500.0,15,,03064000,FATURADO,APROVADA
+PED-1009,Farmácia Popular SP,Impressora Térmica,2,1600.0,5,,04671000,FATURADO,APROVADA
+PED-1010,Studio Design,Notebook Lenovo ThinkPad,1,5300.0,10,,01414001,AGUARDANDO_PAGTO,PENDENTE
+PED-1011,Mercado Bom Preço,Balança Digital,3,3900.0,8,,04829310,FATURADO,APROVADA
+PED-1012,Oficina Mecânica 2000,Tablet Industrial,2,4600.0,0,,04753060,CANCELADO,PENDENTE
