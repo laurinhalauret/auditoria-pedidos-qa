@@ -44,3 +44,6 @@ print(desconto_irregular[["pedido_id", "desconto_pct", "aprovador_desconto"]], "
 
 print("5. Status divergente do faturamento (RN04):")
 print(status_divergente[["pedido_id", "status_sistema", "status_entrega"]])
+
+print("5. Status divergente do faturamento (RN05):")
+print(status_divergente[["pedido_id", "status_sistema", "status_entrega"]])

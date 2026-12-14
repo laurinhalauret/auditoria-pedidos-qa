@@ -1,0 +1,7 @@
+Fiquei com duvidas referente as informações que apareceram no 
+Google colab.
+ 
+O que elas tem haver com as informações do codigo
+no vscode 
+
+O que essa linha nova que voce me pediu para adicionar altero no resultado final ?
