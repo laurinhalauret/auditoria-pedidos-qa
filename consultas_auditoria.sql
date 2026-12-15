@@ -1,10 +1,9 @@
--- RN05: Pedidos faturados no sistema sem registro na expedição
+-- RN06: Envios na expedição sem pedido cadastrado no sistema
 SELECT 
-    s.pedido_id, 
-    s.cliente, 
-    s.status_sistema, 
-    e.status_entrega
-FROM pedidos_sistema s
-LEFT JOIN expedicao_logistica e ON s.pedido_id = e.pedido_id
-WHERE s.status_sistema = 'FATURADO'
-  AND e.pedido_id IS NULL;
+    e.pedido_id, 
+    e.transportadora, 
+    e.status_entrega,
+    s.cliente
+FROM expedicao_logistica e
+LEFT JOIN pedidos_sistema s ON e.pedido_id = s.pedido_id
+WHERE s.pedido_id IS NULL;

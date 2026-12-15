@@ -1,1 +1,1 @@
-- **RN05:** Todo pedido com status `FATURADO` e inspeção `APROVADA` deve possuir registro correspondente na base de expedição.
+- **RN06:** Todo registro enviado pela expedição deve possuir um pedido correspondente cadastrado no sistema de vendas.

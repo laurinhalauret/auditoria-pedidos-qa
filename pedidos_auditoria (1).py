@@ -61,6 +61,14 @@ sem_expedicao = base_completa[
     & (base_completa["status_entrega"].isna())
 ]
 
+# 7. Envio na expedição sem pedido cadastrado no sistema (RN06)
+expedicao_completa = pd.merge(expedicao, sistema, on="pedido_id", how="left")
+sem_cadastro = expedicao_completa[expedicao_completa["cliente"].isna()]
+
+print("\n7. Enviados sem pedido no sistema (RN06):")
+print(sem_cadastro[["pedido_id", "transportadora", "status_entrega"]])
+
+
 print("\n6. Faturados sem envio para expedição (RN05):")
 print(sem_expedicao[["pedido_id", "cliente", "status_sistema"]])
 
@@ -81,6 +89,26 @@ FROM pedidos_sistema s
 LEFT JOIN expediação_logisitica e ON s.pedido_id = e.pedido_id
 WHERE s.status+sistema = 'FATURADO'
   AND e.pedido_id IS NULL;
+"""
+
+pd.read_sql_query(consulta, banco)
+
+import sqlite3
+import pandas as pd
+
+banco = sqlite3.connect(":memory:")
+pd.read_csv("pedidos_sistema.csv", dtype={"cep_entrega": str}).to_sql("pedidos_sistema", banco, index=False)
+pd.read_csv("expedicao_logistica.csv").to_sql("expedicao_logistica", banco, index=False)
+
+consulta = """
+SELECT
+    e.pedido_id,
+    e.transportadora,
+    e.status_entrega,
+    s.cliente
+FROM expedicao_logistica e
+LEFT JOIN pedidos_sistema s ON e.pedido_id = s.pedido_id
+WHERE s.pedido_id IS NULL;
 """
 
 pd.read_sql_query(consulta, banco)
