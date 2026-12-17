@@ -1,0 +1,1 @@
+![Evidência SLA de entrega RN07](evidencias/QA-07-sla-entrega.png)
